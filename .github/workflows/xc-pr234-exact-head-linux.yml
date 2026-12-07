@@ -15,10 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: d7ac3d70ad7cbc803154ce17d11351ffb6751d9f
+          ref: 69462c0737976a289933f7d594b7cdcd87e1cff5
           persist-credentials: false
       - name: Verify PR source revision
-        run: test "$(git rev-parse HEAD)" = "d7ac3d70ad7cbc803154ce17d11351ffb6751d9f"
+        run: test "$(git rev-parse HEAD)" = "69462c0737976a289933f7d594b7cdcd87e1cff5"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
