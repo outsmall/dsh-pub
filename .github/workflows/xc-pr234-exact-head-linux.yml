@@ -26,3 +26,6 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run test
+      - name: Print generated CLI coverage baseline
+        if: always()
+        run: cat apps/cli/.quality-baseline/test-coverage.json
